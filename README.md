@@ -24,6 +24,7 @@ pip install tensorflow numpy pillow
 # What is this?
 This project is a hardware implementation of a Ternary Multiply-Accumulate (MAC) unit on an FPGA, designed to accelerate AI model inference. To validate the hardware, I have implemented and tested a simple ternary network on an example dataset.
 
+
 The model was trained using Quantization Aware Training (QAT), where 32-bit floating-point "shadow weights" are maintained during training but are quantized to ternary values ({-1, 0, 1}) for inference.
 
 In testing, the hardware correctly identified the digit from a 28x28 input image with high precision, as demonstrated by the internal neuron scores below.
@@ -71,3 +72,8 @@ the LED shows LSB as 1 correctly
    - When verified, run synthesis, implementation, and generate the bitstream for Artix-7.
 
 
+/*
+Note: the python part was done entirely by ai i don't have any experience in running or training ai in python so if there is any problems please contact me. 
+
+And the control logic in the fpga side is not the best i know. I didn't give it much thoughts it was forced to make the model work on this specific design. 
+*/
